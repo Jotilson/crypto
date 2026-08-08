@@ -54,4 +54,6 @@ console.log("Palavra-passe introduzida: ",password2)
  const numeros = crypto.randomInt(100)
  console.log(numeros)
 
-console.clear()
+ setTimeout(()=>{
+ console.clear()
+ },1000)
