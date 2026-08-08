@@ -17,7 +17,7 @@
    console.log("Senha: ",senha)
    console.log("Palavra-passe: ",password)
 
-   const user = "Domingos"
+   const user = "Domingos Miala"
     const hashe = crypto.createHash("sha256")
    const senha2 = "Segredo123"
      hashe.update(`${bytes}${senha2}`)
