@@ -3,7 +3,7 @@
  
  const eventos = new EventEmitter()
 
- console.log("\n\n\t\t==================SIMULAÇÃO DE ERRO =======================\n\n")
+ console.log("\n\n\t\t==================SIMULAÇÃO DE ERRO=======================\n\n")
  
  const hash = crypto.createHash("sha256");
   hash.update("Domingos")
