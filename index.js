@@ -3,6 +3,8 @@
  
  const eventos = new EventEmitter()
  
+ console.log("\n\n\t\t=================SIMULAÇÃO DE UMA TELA DE LOGIN================\n\n")
+ 
  const hash = crypto.createHash("sha256");
   hash.update("Domingos")
   console.log(hash.digest("hex"))
