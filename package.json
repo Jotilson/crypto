@@ -1,0 +1,12 @@
+{
+  "name": "crypton",
+  "version": "1.0.0",
+  "description": "módulo crypton",
+  "license": "ISC",
+  "author": "jotilson",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
